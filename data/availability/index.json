@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T10:54:25.803938+00:00",
-  "total_slots": 12422,
+  "updated_at": "2026-12-06T18:58:22.194729+00:00",
+  "total_slots": 12424,
   "months": [
     {
       "month": "2025-10",
@@ -123,11 +123,11 @@
     {
       "month": "2026-12",
       "file": "2026-12.csv",
-      "rows": 87,
-      "bytes": 8381,
-      "sha256": "fb658517dc3ebd696c80a11be2d1deb21bd942b455b6b9a810e203ea9c09ef6f",
+      "rows": 89,
+      "bytes": 8571,
+      "sha256": "054a827580c633fd1c55cce527fcaabd9f9ac0aa7879fe6334f949cf6e056e0f",
       "first_seen": "2026-11-28T13:36:08+00:00",
-      "last_seen": "2026-12-06T10:53:13+00:00"
+      "last_seen": "2026-12-06T18:56:51+00:00"
     }
   ]
 }
